@@ -2,7 +2,11 @@
 
 En enkel skatteberegner i ren HTML, CSS og JavaScript.
 
-**Live:** https://williamxx7.github.io/Dansk_skat_beregner/
+**Live:** https://lab.williamlarsen.dk/skat/ (også tilgængelig på https://williamxx7.github.io/Dansk_skat_beregner/)
+
+## Screenshot
+
+![Eksempelberegning i Dansk skatteberegner 2026](docs/screenshots/skat-beregning.png)
 
 ## Funktioner
 
